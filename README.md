@@ -1,13 +1,13 @@
 # Portofolio Muhammad Zir — MZir.dev
 
-Situs portofolio statis dengan hero parallax cinematic: sore keemasan berganti senja lalu malam berbintang mengikuti scroll.
+Situs portofolio statis bergaya neobrutalism seperti ZirGG: latar biru muda bergrid, aksen hijau/biru/kuning, border hitam, bayangan keras, Archivo Black + Public Sans.
 
 ## Struktur
 
 - `index.html` — halaman utama
-- `assets/css/style.css` — gaya
-- `assets/js/main.js` — parallax, transisi waktu, animasi reveal
-- `assets/img/` — layer SVG parallax, matahari, bulan, foto, OG image, favicon
+- `assets/css/style.css` — gaya neobrutalism, responsive, reduced-motion
+- `assets/js/main.js` — animasi reveal saat scroll
+- `assets/img/` — favicon dan OG image
 - `CNAME` — domain GitHub Pages `zir.is-a.dev`
 
 ## Preview lokal
@@ -20,4 +20,4 @@ Lalu buka http://localhost:4173
 
 ## Deploy
 
-Dideploy ke repo `muhammadzir.github.io` branch `main` via GitHub Actions (GitHub Pages, domain zir.is-a.dev). Scene parallax menemani sepanjang scroll halaman.
+Dideploy ke repo `muhammadzir.github.io` branch `main` via GitHub Actions (GitHub Pages, domain zir.is-a.dev).
